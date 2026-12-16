@@ -3,160 +3,445 @@
 <html lang="mr">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DR SUPER SHOPEE</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>डी आर सुपर शॉपी | स्मार्ट क्यूआर</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;padding:20px 14px;font-family:Arial,sans-serif;background:#eff8f0;color:#173b22}
-.container{max-width:430px;margin:auto}
-.header{background:linear-gradient(135deg,#087a35,#16a34a);color:white;text-align:center;padding:30px 15px;border-radius:22px}
-.logo{font-size:29px;font-weight:900}
-.header p{margin-bottom:0}
-.card{background:white;padding:22px 17px;margin-top:18px;border-radius:20px;box-shadow:0 5px 18px #0001}
-h2{text-align:center;color:#087a35;font-size:21px}
-.desc{text-align:center;color:#666;font-size:14px;line-height:1.6}
-.btn{display:block;width:100%;border:0;border-radius:13px;padding:17px 12px;margin-top:14px;color:white;font-size:16px;font-weight:bold;text-decoration:none;text-align:center;cursor:pointer}
-.review{background:#16833c}
-.whatsapp{background:#16a34a}
-.instagram{background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)}
-.share{background:#2364b5}
-.small{font-size:12px;font-weight:normal;margin-top:5px}
-.info{margin-top:18px;padding:13px;background:#f0f8f1;border-radius:12px;font-size:13px;line-height:1.7}
-.footer{text-align:center;color:#718174;font-size:12px;margin:22px}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e8f5e9, #f5fff5);
+    color: #18351f;
+    min-height: 100vh;
+    padding: 20px 14px;
+}
+
+.container {
+    max-width: 440px;
+    margin: auto;
+}
+
+.header {
+    background: linear-gradient(135deg, #087a35, #16a34a);
+    color: white;
+    text-align: center;
+    padding: 30px 18px;
+    border-radius: 22px;
+    box-shadow: 0 8px 22px #0002;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: 900;
+}
+
+.header h2 {
+    font-size: 20px;
+    margin-top: 12px;
+}
+
+.tagline {
+    font-size: 15px;
+    margin-top: 9px;
+    color: #eaffed;
+}
+
+.content {
+    background: white;
+    padding: 22px 17px;
+    border-radius: 20px;
+    margin-top: 18px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.intro h3 {
+    color: #087a35;
+    font-size: 21px;
+    margin-bottom: 9px;
+}
+
+.intro p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.action {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 16px;
+    margin-top: 13px;
+    border-radius: 13px;
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 3px 8px #00000012;
+    border: none;
+    width: 100%;
+    cursor: pointer;
+    text-align: left;
+}
+
+.action span {
+    font-size: 26px;
+}
+
+.google {
+    background: #16833c;
+}
+
+.whatsapp {
+    background: #16a34a;
+}
+
+.instagram {
+    background: linear-gradient(45deg,#f09433,#dc2743,#bc1888);
+}
+
+.share {
+    background: #2364b5;
+}
+
+.small {
+    font-size: 12px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.info {
+    margin-top: 19px;
+    background: #f0f8f1;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 13px;
+    color: #49604d;
+    line-height: 1.8;
+}
+
+.footer {
+    text-align: center;
+    margin: 22px 0 8px;
+    font-size: 13px;
+    color: #718174;
+    line-height: 1.8;
+}
+
+.footer strong {
+    color: #087a35;
+}
 </style>
 </head>
+
 <body>
+
 <div class="container">
 
-<div class="header">
-  <div class="logo">DR SUPER SHOPEE</div>
-  <p>आपले स्वागत आहे! 🙏</p>
-  <p>कमी दर • विश्वासार्ह गुणवत्ता</p>
-</div>
+    <div class="header">
 
-<div class="card">
-  <h2>आपला अनुभव आमच्यासाठी महत्त्वाचा! ❤️</h2>
-  <p class="desc">आमच्यासोबत खरेदी केल्याबद्दल धन्यवाद.</p>
+        <div class="logo">डी आर सुपर शॉपी</div>
 
-  <button class="btn review" onclick="openReview()">
-    ⭐ Google Review द्या
-    <div class="small">Random Comment Copy + Google Review Open</div>
-  </button>
+        <h2>आपले हार्दिक स्वागत! 🙏</h2>
 
-  <a class="btn whatsapp" href="https://chat.whatsapp.com/DCjVnv4JCdEGbKR5B0wCHq" target="_blank">
-    💬 WhatsApp Group Join करा
-  </a>
+        <div class="tagline">
+            कमी दर • विश्वासार्ह गुणवत्ता
+        </div>
 
-  <a class="btn instagram" href="https://www.instagram.com/dr_super_shopee_mehunbare/" target="_blank">
-    📸 Instagram Follow करा
-  </a>
+    </div>
 
-  <button class="btn share" onclick="shareWebsite()">
-    📲 Friends सोबत Share करा
-  </button>
+    <div class="content">
 
-  <div class="info">
-    <b>Google Review कसा द्यायचा?</b><br>
-    1. Google Review बटन क्लिक करा.<br>
-    2. Comment Copy होईल.<br>
-    3. Google Review उघडेल.<br>
-    4. Comment Paste करून स्वतः Submit करा.
-  </div>
-</div>
+        <div class="intro">
 
-<div class="footer">
-  <b>DR SUPER SHOPEE</b><br>
-  कमी दर • विश्वासार्ह गुणवत्ता<br>
-  Thank You! ❤️
-</div>
+            <h3>आपला अनुभव आमच्यासाठी महत्त्वाचा! ❤️</h3>
+
+            <p>
+                आमच्यासोबत खरेदी केल्याबद्दल धन्यवाद.
+                खालील पर्यायांचा वापर करा.
+            </p>
+
+        </div>
+
+        <!-- GOOGLE REVIEW -->
+
+        <button class="action google" onclick="openReview()">
+
+            <span>⭐</span>
+
+            <div>
+                गुगलवर अभिप्राय द्या
+
+                <div class="small">
+                    अभिप्राय कॉपी करा आणि गुगलवर उघडा
+                </div>
+            </div>
+
+        </button>
+
+        <!-- WHATSAPP -->
+
+        <a class="action whatsapp"
+           href="https://chat.whatsapp.com/DCjVnv4JCdEGbKR5B0wCHq"
+           target="_blank"
+           rel="noopener">
+
+            <span>💬</span>
+
+            <div>
+                व्हॉट्सॲप ग्रुपमध्ये सहभागी व्हा
+
+                <div class="small">
+                    नवीन ऑफर्स आणि माहिती मिळवा
+                </div>
+            </div>
+
+        </a>
+
+        <!-- INSTAGRAM -->
+
+        <a class="action instagram"
+           href="https://www.instagram.com/dr_super_shopee_mehunbare/"
+           target="_blank"
+           rel="noopener">
+
+            <span>📸</span>
+
+            <div>
+                इंस्टाग्रामवर फॉलो करा
+
+                <div class="small">
+                    नवीन पोस्ट आणि ऑफर्स पाहा
+                </div>
+            </div>
+
+        </a>
+
+        <!-- SHARE -->
+
+        <button class="action share" onclick="shareWebsite()">
+
+            <span>📲</span>
+
+            <div>
+                मित्रांसोबत शेअर करा
+
+                <div class="small">
+                    आपल्या मित्रांना आमच्याबद्दल सांगा
+                </div>
+            </div>
+
+        </button>
+
+        <div class="info">
+
+            <strong>⭐ गुगलवर अभिप्राय कसा द्याल?</strong><br>
+
+            १. गुगल अभिप्राय बटण दाबा.<br>
+
+            २. अभिप्राय आपोआप कॉपी होईल.<br>
+
+            ३. गुगल अभिप्राय पेज उघडेल.<br>
+
+            ४. योग्य रेटिंग निवडा.<br>
+
+            ५. कॉपी केलेला मजकूर पेस्ट करा.<br>
+
+            ६. आपला खरा अनुभव तपासून अभिप्राय पाठवा.
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+
+        <strong>डी आर सुपर शॉपी</strong><br>
+
+        कमी दर • विश्वासार्ह गुणवत्ता<br>
+
+        आमच्यासोबत खरेदी केल्याबद्दल धन्यवाद! ❤️
+
+    </div>
+
 </div>
 
 <script>
-const reviewLink = "https://g.page/r/CSbW_UKlUx2FEBM/review";
+
+// गुगल अभिप्राय लिंक
+
+const reviewLink =
+"https://g.page/r/CSbW_UKlUx2FEBM/review";
+
+// २० अभिप्रायांचे नमुने
 
 const reviews = [
-"DR SUPER SHOPEE मध्ये खूप चांगली खरेदीची सोय आहे. सर्व वस्तू एकाच ठिकाणी मिळतात.",
+
+"डी आर सुपर शॉपीमध्ये खूप चांगली खरेदीची सोय आहे. सर्व वस्तू एकाच ठिकाणी मिळतात.",
+
 "उत्तम दुकान, चांगली गुणवत्ता आणि योग्य दर. खरेदीचा अनुभव छान!",
+
 "परिसरातील एक विश्वासार्ह सुपर शॉपी. नक्की भेट द्या.",
+
 "दुकान स्वच्छ आणि व्यवस्थित आहे. सामान शोधणेही सोपे जाते.",
+
 "किराणा आणि रोजच्या गरजेच्या वस्तूंसाठी उत्तम पर्याय.",
+
 "चांगली सेवा आणि खरेदीसाठी छान वातावरण.",
+
 "विविध प्रकारच्या वस्तू एकाच छताखाली उपलब्ध आहेत.",
+
 "योग्य किंमतीत चांगल्या वस्तू मिळतात.",
+
 "कुटुंबासोबत खरेदी करण्यासाठी उत्तम दुकान.",
-"DR SUPER SHOPEE मधील खरेदीचा अनुभव समाधानकारक होता.",
+
+"डी आर सुपर शॉपीमधील खरेदीचा अनुभव समाधानकारक होता.",
+
 "दुकानातील वस्तूंची विविधता आवडली.",
+
 "ग्राहकांशी चांगले वागतात आणि मदत करतात.",
+
 "रोजच्या गरजेच्या वस्तूंसाठी सोयीचे ठिकाण.",
+
 "चांगली व्यवस्था आणि खरेदीचा आनंददायी अनुभव.",
+
 "परिसरातील ग्राहकांसाठी खूप उपयोगी सुपरमार्केट.",
+
 "एकाच ठिकाणी भरपूर पर्याय मिळतात.",
+
 "दुकानाची मांडणी आणि वस्तूंची उपलब्धता छान आहे.",
+
 "योग्य दरात खरेदी करण्यासाठी चांगला पर्याय.",
-"DR SUPER SHOPEE ची सेवा आवडली. पुन्हा नक्की भेट देईन.",
+
+"डी आर सुपर शॉपीची सेवा आवडली. पुन्हा नक्की भेट देईन.",
+
 "कमी दर आणि विश्वासार्ह गुणवत्ता — खरेदीचा चांगला अनुभव!"
+
 ];
 
+
+// एक क्लिकमध्ये अभिप्राय कॉपी आणि गुगल उघडा
+
 async function openReview() {
-  const comment = reviews[Math.floor(Math.random() * reviews.length)];
 
-  // Open Google immediately from the button click
-  const reviewTab = window.open(reviewLink, "_blank");
+    const randomIndex =
+        Math.floor(Math.random() * reviews.length);
 
-  let copied = false;
+    const comment = reviews[randomIndex];
 
-  try {
-    await navigator.clipboard.writeText(comment);
-    copied = true;
-  } catch (e) {
-    const box = document.createElement("textarea");
-    box.value = comment;
-    box.style.position = "fixed";
-    box.style.left = "-9999px";
-    document.body.appendChild(box);
-    box.select();
+    // गुगल पेज नवीन टॅबमध्ये उघडा
+
+    const reviewTab = window.open(reviewLink, "_blank");
+
+    let copied = false;
 
     try {
-      copied = document.execCommand("copy");
-    } catch (err) {}
 
-    box.remove();
-  }
+        await navigator.clipboard.writeText(comment);
 
-  if (copied) {
-    alert("तुमचा Comment Copy झाला! Google Review मध्ये Paste करा. ❤️");
-  } else {
-    alert("Automatic Copy झाले नाही. हा Comment Copy करा:\n\n" + comment);
-    if (reviewTab) {
-      // Google Review tab is already open
+        copied = true;
+
+    } catch (error) {
+
+        const box = document.createElement("textarea");
+
+        box.value = comment;
+
+        box.style.position = "fixed";
+        box.style.left = "-9999px";
+
+        document.body.appendChild(box);
+
+        box.select();
+
+        try {
+
+            copied = document.execCommand("copy");
+
+        } catch (e) {}
+
+        box.remove();
+
     }
-  }
 
-  if (!reviewTab) {
-    alert("Browser ने नवीन Tab रोखला. कृपया Google Review लिंक उघडा.");
-  }
+    if (copied) {
+
+        alert(
+            "तुमचा अभिप्राय कॉपी झाला! ❤️\n\nगुगलवर पेस्ट करून आपला खरा अनुभव पाठवा."
+        );
+
+    } else {
+
+        alert(
+            "अभिप्राय आपोआप कॉपी झाला नाही.\n\nहा मजकूर कॉपी करा:\n\n" + comment
+        );
+
+    }
+
+    if (!reviewTab) {
+
+        alert(
+            "ब्राउझरने नवीन टॅब उघडण्यास परवानगी दिली नाही. कृपया पुन्हा प्रयत्न करा."
+        );
+
+    }
+
 }
+
+
+// मित्रांसोबत वेबसाइट शेअर करा
 
 async function shareWebsite() {
-  const data = {
-    title: "DR SUPER SHOPEE",
-    text: "DR SUPER SHOPEE - कमी दर • विश्वासार्ह गुणवत्ता",
-    url: window.location.href
-  };
 
-  if (navigator.share) {
-    try {
-      await navigator.share(data);
-    } catch(e) {}
-  } else {
-    try {
-      await navigator.clipboard.writeText(data.text + " " + data.url);
-      alert("Website Link Copy झाली!");
-    } catch(e) {
-      alert("तुमच्या Browser मधून Share करा.");
+    const shareData = {
+
+        title: "डी आर सुपर शॉपी",
+
+        text: "डी आर सुपर शॉपी - कमी दर • विश्वासार्ह गुणवत्ता. आमच्याशी जोडले जा!",
+
+        url: window.location.href
+
+    };
+
+    if (navigator.share) {
+
+        try {
+
+            await navigator.share(shareData);
+
+        } catch (error) {}
+
+    } else {
+
+        try {
+
+            await navigator.clipboard.writeText(
+                shareData.text + " " + shareData.url
+            );
+
+            alert("वेबसाइटची लिंक कॉपी झाली! मित्रांना पाठवा.");
+
+        } catch (error) {
+
+            alert("कृपया वेबसाइटची लिंक कॉपी करून शेअर करा.");
+
+        }
+
     }
-  }
+
 }
+
 </script>
+
 </body>
 </html>
