@@ -1,100 +1,207 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="mr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#14532d">
-<title>DR SUPER SHOPEE | Customer Connect</title>
+<title>DR SUPER SHOPEE</title>
+
 <style>
-:root{--green:#14532d;--green2:#166534;--pale:#f0fdf4;--ink:#17251c;--muted:#647067;--gold:#e5a000}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#eaf7ed,#f8faf8 48%,#fff);font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);min-height:100vh;padding:22px 14px}
-main{max-width:510px;margin:auto}.card{background:#fff;border:1px solid #e4eee6;border-radius:24px;padding:25px 20px;box-shadow:0 12px 35px #174b2412}
-.brand{text-align:center}.mark{width:68px;height:68px;margin:0 auto 10px;border-radius:20px;background:var(--green);color:#fff;display:grid;place-items:center;font-weight:900;font-size:23px;letter-spacing:-1px}
-h1{font-size:27px;margin:8px 0;color:var(--green);letter-spacing:.2px}.tag{font-size:14px;color:var(--muted);margin:0}.thanks{font-size:17px;font-weight:700;margin:22px 0 6px;text-align:center}.sub{text-align:center;color:var(--muted);font-size:13px;margin:0 0 20px}
-.actions{display:grid;gap:11px}.action{display:flex;align-items:center;gap:14px;padding:15px;border:1px solid #e6eee7;border-radius:16px;text-decoration:none;color:var(--ink);background:#fff;transition:.15s}.action:active{transform:scale(.985)}.ico{width:45px;height:45px;flex:0 0 45px;border-radius:13px;display:grid;place-items:center;font-size:23px;background:var(--pale)}.action b{display:block;font-size:16px}.action small{display:block;color:var(--muted);margin-top:4px;font-size:12px}.arrow{margin-left:auto;color:#809087;font-size:21px}
-.reviewbox{margin-top:17px;padding:17px;border-radius:17px;background:#f7faf7;border:1px solid #e6eee7}.reviewbox h2{font-size:17px;margin:0 0 7px}.reviewbox p{font-size:12px;color:var(--muted);margin:0 0 13px;line-height:1.5}
-label{font-size:13px;font-weight:700;display:block;margin:12px 0 7px}.stars{display:flex;gap:7px}.star{border:1px solid #e1e8e2;background:white;border-radius:10px;padding:8px 11px;font-size:20px;color:#a0a0a0;cursor:pointer}.star.selected{color:var(--gold);border-color:#f2d58a;background:#fffaf0}
-select,textarea{width:100%;border:1px solid #dce6de;border-radius:11px;padding:12px;font:inherit;background:white;color:var(--ink)}textarea{min-height:78px;resize:vertical}
-.btn{border:0;border-radius:12px;padding:13px 16px;font-weight:700;font-size:14px;cursor:pointer;background:var(--green);color:white;width:100%;margin-top:12px}.btn.secondary{background:#e8f4eb;color:var(--green)}
-.note{font-size:11px;color:var(--muted);line-height:1.5;margin:10px 0 0}.footer{text-align:center;font-size:12px;color:var(--muted);padding:18px 5px 4px}.toast{font-size:12px;color:var(--green);min-height:17px;margin-top:7px}
+*{box-sizing:border-box}
+body{
+ margin:0;padding:20px 14px;
+ font-family:Arial,sans-serif;
+ background:#f0f7f1;color:#17351f;
+}
+.container{
+ max-width:480px;margin:auto;
+ background:white;padding:25px 18px;
+ border-radius:22px;
+ box-shadow:0 5px 25px #0001;
+}
+header{text-align:center}
+.logo{
+ background:#14532d;color:white;
+ width:65px;height:65px;border-radius:18px;
+ display:grid;place-items:center;
+ font-size:25px;font-weight:bold;margin:auto;
+}
+h1{color:#14532d;font-size:26px;margin:12px 0 5px}
+.tag{color:#666;font-size:13px}
+h2{text-align:center;font-size:18px;margin:22px 0}
+.btn{
+ display:flex;align-items:center;
+ text-decoration:none;color:#17351f;
+ background:#f7faf7;border:1px solid #e2ebe3;
+ border-radius:14px;padding:16px;
+ margin:12px 0;font-weight:bold;
+ gap:14px;
+}
+.icon{font-size:27px}
+.info{display:block;font-size:11px;color:#777;font-weight:normal;margin-top:5px}
+.review{
+ background:#f3faf4;padding:16px;
+ border-radius:15px;margin-top:22px;
+}
+select,textarea{
+ width:100%;padding:12px;margin:8px 0;
+ border:1px solid #ddd;border-radius:9px;
+ font-size:14px;
+}
+button{
+ width:100%;padding:13px;
+ border:0;border-radius:10px;
+ background:#14532d;color:white;
+ font-weight:bold;margin-top:9px;
+ cursor:pointer;
+}
+.stars{display:flex;gap:5px}
+.star{
+ width:auto;background:white;color:#999;
+ border:1px solid #ddd;font-size:22px;padding:7px 12px;
+}
+.star.active{color:#e5a000}
+small{color:#666;line-height:1.5}
+footer{text-align:center;font-size:12px;color:#777;margin:20px 0}
 </style>
 </head>
+
 <body>
-<main>
-<section class="card">
-  <header class="brand">
-    <div class="mark">DR</div>
-    <h1>DR SUPER SHOPEE</h1>
-    <p class="tag">कमी दर • विश्वासार्ह गुणवत्ता</p>
-  </header>
-  <p class="thanks">आपल्या खरेदीबद्दल मनःपूर्वक धन्यवाद! ❤️</p>
-  <p class="sub">आमच्याशी जोडलेले राहा आणि तुमचा अनुभव सांगा.</p>
+<div class="container">
 
-  <div class="actions">
-    <a class="action" href="https://g.page/r/CSbW_UKlUx2FEBM/review" target="_blank" rel="noopener">
-      <span class="ico">⭐</span><span><b>Google Review द्या</b><small>तुमचा प्रामाणिक अनुभव सांगा</small></span><span class="arrow">›</span>
-    </a>
-    <a class="action" href="https://chat.whatsapp.com/DCjVnv4JCdEGbKR5B0wCHq" target="_blank" rel="noopener">
-      <span class="ico">🟢</span><span><b>WhatsApp Group Join करा</b><small>नवीन ऑफर्स आणि अपडेट्स मिळवा</small></span><span class="arrow">›</span>
-    </a>
-    <a class="action" href="https://www.instagram.com/dr_super_shopee_mehunbare/" target="_blank" rel="noopener">
-      <span class="ico">📸</span><span><b>Instagram Follow करा</b><small>आमच्या नवीन पोस्ट आणि ऑफर्स पाहा</small></span><span class="arrow">›</span>
-    </a>
-    <button class="action" id="shareBtn" style="text-align:left;width:100%;cursor:pointer">
-      <span class="ico">📲</span><span><b>मित्रांना Share करा</b><small>DR SUPER SHOPEE बद्दल सांगा</small></span><span class="arrow">›</span>
-    </button>
-  </div>
+<header>
+<div class="logo">DR</div>
+<h1>DR SUPER SHOPEE</h1>
+<div class="tag">कमी दर • विश्वासार्ह गुणवत्ता</div>
+</header>
 
-  <section class="reviewbox">
-    <h2>✍️ Review लिहिण्यास मदत हवी आहे?</h2>
-    <p>तुमचा खरा अनुभव निवडा. आम्ही त्यावर आधारित मजकूर सुचवू. तो तपासून तुम्ही स्वतः Google वर पोस्ट करू शकता.</p>
-    <label for="rating">तुमचे Rating</label>
-    <div class="stars" id="stars" aria-label="Rating">
-      <button class="star" data-v="1" aria-label="1 star">★</button><button class="star" data-v="2" aria-label="2 stars">★</button><button class="star" data-v="3" aria-label="3 stars">★</button><button class="star" data-v="4" aria-label="4 stars">★</button><button class="star selected" data-v="5" aria-label="5 stars">★</button>
-    </div>
-    <label for="experience">तुमचा अनुभव</label>
-    <select id="experience">
-      <option value="कमी दर आणि चांगल्या ऑफर्स">कमी दर आणि चांगल्या ऑफर्स</option>
-      <option value="चांगली सेवा आणि उत्पादनांची गुणवत्ता">चांगली सेवा आणि उत्पादनांची गुणवत्ता</option>
-      <option value="वस्तूंची चांगली विविधता आणि खरेदीचा अनुभव">वस्तूंची चांगली विविधता आणि खरेदीचा अनुभव</option>
-      <option value="स्वच्छ दुकान आणि मदत करणारे कर्मचारी">स्वच्छ दुकान आणि मदत करणारे कर्मचारी</option>
-      <option value="माझा अनुभव अपेक्षेप्रमाणे नव्हता">माझा अनुभव अपेक्षेप्रमाणे नव्हता</option>
-    </select>
-    <label for="extra">अधिक काही सांगायचे असल्यास (ऐच्छिक)</label>
-    <textarea id="extra" placeholder="तुमच्या स्वतःच्या शब्दांत लिहा..."></textarea>
-    <button class="btn secondary" id="makeReview">माझ्यासाठी Review मजकूर तयार करा</button>
-    <label for="draft">तुमचा Review मजकूर</label>
-    <textarea id="draft" placeholder="तयार केलेला मजकूर येथे दिसेल..."></textarea>
-    <button class="btn" id="copyReview">Review Copy करा</button>
-    <button class="btn secondary" id="openGoogle">Google Maps वर जा आणि स्वतः Review Post करा</button>
-    <div class="toast" id="toast" aria-live="polite"></div>
-    <p class="note">टीप: Rating आणि Review पूर्णपणे तुमच्या अनुभवावर आधारित असावा. येथे निवडलेले Rating Google वर आपोआप पाठवले जात नाही. Google वर पोस्ट करण्यापूर्वी मजकूर व Rating तपासा. नकारात्मक अनुभवही प्रामाणिकपणे नोंदवू शकता.</p>
-  </section>
-</section>
-<footer class="footer">DR SUPER SHOPEE · Mehunbare<br>कमी दर • विश्वासार्ह गुणवत्ता</footer>
-</main>
+<h2>आपल्या खरेदीबद्दल धन्यवाद! ❤️</h2>
+
+<a class="btn" href="https://g.page/r/CSbW_UKlUx2FEBM/review" target="_blank">
+<span class="icon">⭐</span>
+<span>Google Review द्या
+<span class="info">तुमचा अनुभव Google वर सांगा</span>
+</span>
+</a>
+
+<a class="btn" href="https://chat.whatsapp.com/DCjVnv4JCdEGbKR5B0wCHq" target="_blank">
+<span class="icon">🟢</span>
+<span>WhatsApp Group Join करा
+<span class="info">नवीन ऑफर्स मिळवा</span>
+</span>
+</a>
+
+<a class="btn" href="https://www.instagram.com/dr_super_shopee_mehunbare/" target="_blank">
+<span class="icon">📸</span>
+<span>Instagram Follow करा
+<span class="info">आमच्या पोस्ट पाहा</span>
+</span>
+</a>
+
+<a class="btn" href="#" id="share">
+<span class="icon">📲</span>
+<span>मित्रांना Share करा
+<span class="info">आमची जाहिरात शेअर करा</span>
+</span>
+</a>
+
+<div class="review">
+<h3>✍️ AI Review Assistant</h3>
+<small>तुमच्या खऱ्या अनुभवावर आधारित Review तयार करा.</small>
+
+<p>तुमचे Rating निवडा:</p>
+<div class="stars">
+<button class="star" data-rating="1">★</button>
+<button class="star" data-rating="2">★</button>
+<button class="star" data-rating="3">★</button>
+<button class="star" data-rating="4">★</button>
+<button class="star active" data-rating="5">★</button>
+</div>
+
+<p>तुमचा अनुभव:</p>
+<select id="experience">
+<option value="कमी दर आणि चांगल्या ऑफर्स">कमी दर आणि चांगल्या ऑफर्स</option>
+<option value="चांगली सेवा आणि गुणवत्ता">चांगली सेवा आणि गुणवत्ता</option>
+<option value="उत्तम वस्तूंची विविधता">उत्तम वस्तूंची विविधता</option>
+<option value="स्वच्छ दुकान आणि चांगले कर्मचारी">स्वच्छ दुकान आणि चांगले कर्मचारी</option>
+<option value="माझा अनुभव अपेक्षेप्रमाणे नव्हता">माझा अनुभव अपेक्षेप्रमाणे नव्हता</option>
+</select>
+
+<textarea id="extra" placeholder="तुमचा स्वतःचा अनुभव (ऐच्छिक)"></textarea>
+
+<button onclick="makeReview()">Review तयार करा</button>
+
+<textarea id="reviewText" placeholder="तुमचा Review येथे दिसेल..."></textarea>
+
+<button onclick="copyReview()">Review Copy करा</button>
+<button onclick="openReview()">Google Review उघडा</button>
+
+<p><small>
+टीप: AI फक्त Review मजकूर सुचवतो. ग्राहकाने स्वतः योग्य Rating निवडून प्रामाणिक Review Google वर Submit करावा. Rating आपोआप Submit होत नाही.
+</small></p>
+</div>
+
+<footer>
+DR SUPER SHOPEE<br>
+कमी दर • विश्वासार्ह गुणवत्ता
+</footer>
+
+</div>
+
 <script>
 let rating=5;
-const stars=[...document.querySelectorAll('.star')];
-function setRating(v){rating=v;stars.forEach(s=>s.classList.toggle('selected',Number(s.dataset.v)<=v));}
-stars.forEach(s=>s.addEventListener('click',()=>setRating(Number(s.dataset.v))));
-const experience=document.getElementById('experience'), extra=document.getElementById('extra'), draft=document.getElementById('draft'), toast=document.getElementById('toast');
-document.getElementById('makeReview').addEventListener('click',()=>{
-  const intro=rating>=4?'DR SUPER SHOPEE येथे माझा अनुभव चांगला होता.':rating===3?'DR SUPER SHOPEE येथे माझा अनुभव ठीकठाक होता.':'DR SUPER SHOPEE येथे माझा अनुभव अपेक्षेप्रमाणे नव्हता.';
-  draft.value=intro+' '+experience.value+'.'+(extra.value.trim()?' '+extra.value.trim():'');
-  toast.textContent='मजकूर तयार झाला. कृपया तो तपासा आणि आवश्यक बदल करा.';
+
+document.querySelectorAll(".star").forEach(btn=>{
+ btn.onclick=()=>{
+  rating=Number(btn.dataset.rating);
+  document.querySelectorAll(".star").forEach(s=>{
+   s.classList.toggle("active",Number(s.dataset.rating)<=rating);
+  });
+ };
 });
-document.getElementById('copyReview').addEventListener('click',async()=>{
-  if(!draft.value.trim()){toast.textContent='आधी Review मजकूर तयार करा किंवा लिहा.';return;}
-  try{await navigator.clipboard.writeText(draft.value);toast.textContent='Review मजकूर Copy झाला.';}
-  catch(e){draft.select();toast.textContent='मजकूर Select केला आहे. Copy करा.';}
-});
-document.getElementById('openGoogle').addEventListener('click',()=>window.open('https://maps.app.goo.gl/ygHTWjQppN4WtYWP6','_blank','noopener'));
-document.getElementById('shareBtn').addEventListener('click',async()=>{
- const msg='DR SUPER SHOPEE, Mehunbare — कमी दर • विश्वासार्ह गुणवत्ता. आमच्याशी येथे जोडले जा: '+location.href;
- if(navigator.share){try{await navigator.share({title:'DR SUPER SHOPEE',text:msg,url:location.href});}catch(e){}}
- else{try{await navigator.clipboard.writeText(msg);toast.textContent='Share संदेश Copy झाला.';}catch(e){toast.textContent=msg;}}
-});
+
+function makeReview(){
+ const experience=document.getElementById("experience").value;
+ const extra=document.getElementById("extra").value;
+ let intro=rating>=4
+ ? "DR SUPER SHOPEE येथे माझा अनुभव चांगला होता."
+ : rating===3
+ ? "DR SUPER SHOPEE येथे माझा अनुभव ठीकठाक होता."
+ : "DR SUPER SHOPEE येथे माझा अनुभव अपेक्षेप्रमाणे नव्हता.";
+
+ document.getElementById("reviewText").value=
+ intro+" "+experience+". "+extra;
+}
+
+async function copyReview(){
+ const text=document.getElementById("reviewText").value;
+ if(!text.trim()){alert("आधी Review तयार करा.");return;}
+ try{
+  await navigator.clipboard.writeText(text);
+  alert("Review Copy झाला!");
+ }catch(e){
+  document.getElementById("reviewText").select();
+  alert("मजकूर Select केला आहे. Copy करा.");
+ }
+}
+
+function openReview(){
+ window.open("https://g.page/r/CSbW_UKlUx2FEBM/review","_blank");
+}
+
+document.getElementById("share").onclick=async(e)=>{
+ e.preventDefault();
+ const msg="DR SUPER SHOPEE, Mehunbare ❤️ कमी दर • विश्वासार्ह गुणवत्ता!";
+ if(navigator.share){
+  try{await navigator.share({title:"DR SUPER SHOPEE",text:msg,url:location.href});}catch(e){}
+ }else{
+  try{
+   await navigator.clipboard.writeText(msg+" "+location.href);
+   alert("Share संदेश Copy झाला!");
+  }catch(err){alert(msg+" "+location.href);}
+ }
+};
 </script>
-</body></html><a class="action" href="https://g.page/r/CSbW_UKlUx2FEBM/review"
-                window.open('https://g.page/r/CSbW_UKlUx2FEBM/review','_blank','noopener')
+</body>
+</html>
