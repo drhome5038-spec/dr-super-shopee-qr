@@ -1,6 +1,78 @@
 
-const reviewLink =
-"https://g.page/r/CSbW_UKlUx2FEBM/review";
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DR SUPER SHOPEE</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:20px 14px;font-family:Arial,sans-serif;background:#eff8f0;color:#173b22}
+.container{max-width:430px;margin:auto}
+.header{background:linear-gradient(135deg,#087a35,#16a34a);color:white;text-align:center;padding:30px 15px;border-radius:22px}
+.logo{font-size:29px;font-weight:900}
+.header p{margin-bottom:0}
+.card{background:white;padding:22px 17px;margin-top:18px;border-radius:20px;box-shadow:0 5px 18px #0001}
+h2{text-align:center;color:#087a35;font-size:21px}
+.desc{text-align:center;color:#666;font-size:14px;line-height:1.6}
+.btn{display:block;width:100%;border:0;border-radius:13px;padding:17px 12px;margin-top:14px;color:white;font-size:16px;font-weight:bold;text-decoration:none;text-align:center;cursor:pointer}
+.review{background:#16833c}
+.whatsapp{background:#16a34a}
+.instagram{background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)}
+.share{background:#2364b5}
+.small{font-size:12px;font-weight:normal;margin-top:5px}
+.info{margin-top:18px;padding:13px;background:#f0f8f1;border-radius:12px;font-size:13px;line-height:1.7}
+.footer{text-align:center;color:#718174;font-size:12px;margin:22px}
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="header">
+  <div class="logo">DR SUPER SHOPEE</div>
+  <p>आपले स्वागत आहे! 🙏</p>
+  <p>कमी दर • विश्वासार्ह गुणवत्ता</p>
+</div>
+
+<div class="card">
+  <h2>आपला अनुभव आमच्यासाठी महत्त्वाचा! ❤️</h2>
+  <p class="desc">आमच्यासोबत खरेदी केल्याबद्दल धन्यवाद.</p>
+
+  <button class="btn review" onclick="openReview()">
+    ⭐ Google Review द्या
+    <div class="small">Random Comment Copy + Google Review Open</div>
+  </button>
+
+  <a class="btn whatsapp" href="https://chat.whatsapp.com/DCjVnv4JCdEGbKR5B0wCHq" target="_blank">
+    💬 WhatsApp Group Join करा
+  </a>
+
+  <a class="btn instagram" href="https://www.instagram.com/dr_super_shopee_mehunbare/" target="_blank">
+    📸 Instagram Follow करा
+  </a>
+
+  <button class="btn share" onclick="shareWebsite()">
+    📲 Friends सोबत Share करा
+  </button>
+
+  <div class="info">
+    <b>Google Review कसा द्यायचा?</b><br>
+    1. Google Review बटन क्लिक करा.<br>
+    2. Comment Copy होईल.<br>
+    3. Google Review उघडेल.<br>
+    4. Comment Paste करून स्वतः Submit करा.
+  </div>
+</div>
+
+<div class="footer">
+  <b>DR SUPER SHOPEE</b><br>
+  कमी दर • विश्वासार्ह गुणवत्ता<br>
+  Thank You! ❤️
+</div>
+</div>
+
+<script>
+const reviewLink = "https://g.page/r/CSbW_UKlUx2FEBM/review";
 
 const reviews = [
 "DR SUPER SHOPEE मध्ये खूप चांगली खरेदीची सोय आहे. सर्व वस्तू एकाच ठिकाणी मिळतात.",
@@ -26,34 +98,65 @@ const reviews = [
 ];
 
 async function openReview() {
-    const randomIndex = Math.floor(Math.random() * reviews.length);
-    const comment = reviews[randomIndex];
+  const comment = reviews[Math.floor(Math.random() * reviews.length)];
 
-    let copied = false;
+  // Open Google immediately from the button click
+  const reviewTab = window.open(reviewLink, "_blank");
+
+  let copied = false;
+
+  try {
+    await navigator.clipboard.writeText(comment);
+    copied = true;
+  } catch (e) {
+    const box = document.createElement("textarea");
+    box.value = comment;
+    box.style.position = "fixed";
+    box.style.left = "-9999px";
+    document.body.appendChild(box);
+    box.select();
 
     try {
-        await navigator.clipboard.writeText(comment);
-        copied = true;
-    } catch (e) {
-        const area = document.createElement("textarea");
-        area.value = comment;
-        area.style.position = "fixed";
-        area.style.opacity = "0";
-        document.body.appendChild(area);
-        area.select();
+      copied = document.execCommand("copy");
+    } catch (err) {}
 
-        try {
-            copied = document.execCommand("copy");
-        } catch (err) {}
+    box.remove();
+  }
 
-        area.remove();
+  if (copied) {
+    alert("तुमचा Comment Copy झाला! Google Review मध्ये Paste करा. ❤️");
+  } else {
+    alert("Automatic Copy झाले नाही. हा Comment Copy करा:\n\n" + comment);
+    if (reviewTab) {
+      // Google Review tab is already open
     }
+  }
 
-    if (copied) {
-        alert("तुमचा Review Comment Copy झाला! आता Google Review मध्ये Paste करा.");
-    } else {
-        alert("Comment Copy झाला नाही. कृपया पुन्हा प्रयत्न करा.");
-    }
-
-    window.open(reviewLink, "_blank");
+  if (!reviewTab) {
+    alert("Browser ने नवीन Tab रोखला. कृपया Google Review लिंक उघडा.");
+  }
 }
+
+async function shareWebsite() {
+  const data = {
+    title: "DR SUPER SHOPEE",
+    text: "DR SUPER SHOPEE - कमी दर • विश्वासार्ह गुणवत्ता",
+    url: window.location.href
+  };
+
+  if (navigator.share) {
+    try {
+      await navigator.share(data);
+    } catch(e) {}
+  } else {
+    try {
+      await navigator.clipboard.writeText(data.text + " " + data.url);
+      alert("Website Link Copy झाली!");
+    } catch(e) {
+      alert("तुमच्या Browser मधून Share करा.");
+    }
+  }
+}
+</script>
+</body>
+</html>
