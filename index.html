@@ -1,239 +1,4 @@
 
-<!DOCTYPE html>
-<html lang="mr">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#087a35">
-<title>डी आर सुपर शॉपी</title>
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #e8f5e9, #f5fff5);
-    color: #18351f;
-    min-height: 100vh;
-    padding: 18px 13px;
-}
-
-.container {
-    max-width: 440px;
-    margin: auto;
-}
-
-.header {
-    background: linear-gradient(135deg, #087a35, #16a34a);
-    color: white;
-    text-align: center;
-    padding: 30px 15px;
-    border-radius: 22px;
-    box-shadow: 0 8px 22px #0002;
-}
-
-.logo {
-    font-size: 29px;
-    font-weight: 900;
-}
-
-.header h2 {
-    font-size: 19px;
-    margin-top: 12px;
-}
-
-.tagline {
-    font-size: 15px;
-    margin-top: 9px;
-    color: #eaffed;
-}
-
-.content {
-    background: white;
-    padding: 22px 16px;
-    border-radius: 20px;
-    margin-top: 18px;
-    box-shadow: 0 5px 20px #00000010;
-}
-
-.intro {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-.intro h3 {
-    color: #087a35;
-    font-size: 20px;
-    margin-bottom: 9px;
-}
-
-.intro p {
-    font-size: 14px;
-    color: #666;
-    line-height: 1.6;
-}
-
-.action {
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    padding: 16px;
-    margin-top: 13px;
-    border-radius: 13px;
-    text-decoration: none;
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    width: 100%;
-    cursor: pointer;
-    border: none;
-    text-align: left;
-}
-
-.action span {
-    font-size: 26px;
-}
-
-.google { background: #16833c; }
-.whatsapp { background: #16a34a; }
-.instagram {
-    background: linear-gradient(45deg,#f09433,#dc2743,#bc1888);
-}
-.share { background: #2364b5; }
-
-.small {
-    font-size: 12px;
-    font-weight: normal;
-    margin-top: 5px;
-}
-
-.info {
-    margin-top: 19px;
-    background: #f0f8f1;
-    padding: 14px;
-    border-radius: 12px;
-    font-size: 13px;
-    color: #49604d;
-    line-height: 1.8;
-}
-
-.status {
-    display: none;
-    margin-top: 14px;
-    background: #e8f5e9;
-    border: 1px solid #a5d6a7;
-    padding: 14px;
-    border-radius: 12px;
-    color: #17652b;
-    font-size: 14px;
-    line-height: 1.6;
-    word-break: break-word;
-}
-
-.footer {
-    text-align: center;
-    margin: 22px 0 8px;
-    font-size: 13px;
-    color: #718174;
-    line-height: 1.8;
-}
-
-.footer strong {
-    color: #087a35;
-}
-</style>
-</head>
-
-<body>
-
-<div class="container">
-
-    <div class="header">
-        <div class="logo">डी आर सुपर शॉपी</div>
-        <h2>आपले हार्दिक स्वागत! 🙏</h2>
-        <div class="tagline">कमी दर • विश्वासार्ह गुणवत्ता</div>
-    </div>
-
-    <div class="content">
-
-        <div class="intro">
-            <h3>आपला अनुभव आमच्यासाठी महत्त्वाचा! ❤️</h3>
-            <p>
-                आमच्यासोबत खरेदी केल्याबद्दल धन्यवाद.
-                खालील पर्याय निवडा.
-            </p>
-        </div>
-
-        <button class="action google" onclick="openReview()">
-            <span>⭐</span>
-            <div>
-                गुगलवर अभिप्राय द्या
-                <div class="small">
-                    अभिप्राय कॉपी करा आणि गुगलवर उघडा
-                </div>
-            </div>
-        </button>
-
-        <div id="copyStatus" class="status"></div>
-
-        <a class="action whatsapp"
-           href="https://chat.whatsapp.com/DCjVnv4JCdEGbKR5B0wCHq"
-           target="_blank" rel="noopener">
-            <span>💬</span>
-            <div>
-                व्हॉट्सॲप ग्रुपमध्ये सहभागी व्हा
-                <div class="small">नवीन ऑफर्स आणि माहिती मिळवा</div>
-            </div>
-        </a>
-
-        <a class="action instagram"
-           href="https://www.instagram.com/dr_super_shopee_mehunbare/"
-           target="_blank" rel="noopener">
-            <span>📸</span>
-            <div>
-                इंस्टाग्रामवर फॉलो करा
-                <div class="small">नवीन पोस्ट आणि ऑफर्स पाहा</div>
-            </div>
-        </a>
-
-        <button class="action share" onclick="shareWebsite()">
-            <span>📲</span>
-            <div>
-                मित्रांसोबत शेअर करा
-                <div class="small">आपल्या मित्रांना आमच्याबद्दल सांगा</div>
-            </div>
-        </button>
-
-        <div class="info">
-            <b>⭐ गुगलवर अभिप्राय कसा द्याल?</b><br>
-            १. गुगल अभिप्राय बटण दाबा.<br>
-            २. अभिप्राय कॉपी होईल.<br>
-            ३. गुगल अभिप्राय पेज उघडेल.<br>
-            ४. योग्य रेटिंग निवडा.<br>
-            ५. अभिप्राय पेस्ट करून स्वतः पाठवा.
-        </div>
-
-    </div>
-
-    <div class="footer">
-        <strong>डी आर सुपर शॉपी</strong><br>
-        कमी दर • विश्वासार्ह गुणवत्ता<br>
-        आमच्यासोबत खरेदी केल्याबद्दल धन्यवाद! ❤️
-    </div>
-
-</div>
-
-<script>
-
-// गुगल अभिप्राय लिंक
-const reviewLink =
-"https://g.page/r/CSbW_UKlUx2FEBM/review";
-
-// २० अभिप्राय नमुने
 const reviews = [
 "डी आर सुपर शॉपीमध्ये खूप चांगली खरेदीची सोय आहे. सर्व वस्तू एकाच ठिकाणी मिळतात.",
 "उत्तम दुकान, चांगली गुणवत्ता आणि योग्य दर. खरेदीचा अनुभव छान!",
@@ -257,149 +22,57 @@ const reviews = [
 "कमी दर आणि विश्वासार्ह गुणवत्ता — खरेदीचा चांगला अनुभव!"
 ];
 
-// Copy करण्याचा पर्यायी मार्ग
-function fallbackCopy(text) {
+let currentComment = "";
 
-    const area = document.createElement("textarea");
+function generateComment() {
+    const index = Math.floor(Math.random() * reviews.length);
 
-    area.value = text;
-    area.setAttribute("readonly", "");
+    currentComment = reviews[index];
 
-    area.style.position = "fixed";
-    area.style.top = "0";
-    area.style.left = "0";
-    area.style.width = "2px";
-    area.style.height = "2px";
-    area.style.opacity = "0";
+    document.getElementById("commentBox").textContent =
+        currentComment;
 
-    document.body.appendChild(area);
+    document.getElementById("message").textContent =
+        "नवीन अभिप्राय तयार झाला! ❤️";
+}
 
-    area.focus();
-    area.select();
-    area.setSelectionRange(0, text.length);
+async function copyComment() {
 
-    let success = false;
+    if (!currentComment) {
+        document.getElementById("message").textContent =
+            "आधी नवीन अभिप्राय तयार करा.";
+        return;
+    }
 
     try {
-        success = document.execCommand("copy");
-    } catch (error) {
-        success = false;
-    }
+        await navigator.clipboard.writeText(currentComment);
 
-    area.remove();
-
-    return success;
-}
-
-// अभिप्राय कॉपी आणि गुगल उघडणे
-async function openReview() {
-
-    const comment =
-        reviews[Math.floor(Math.random() * reviews.length)];
-
-    const status = document.getElementById("copyStatus");
-
-    // बटण क्लिक होताच Google Review उघडण्याचा प्रयत्न
-    const reviewWindow = window.open(reviewLink, "_blank");
-
-    let copied = false;
-
-    // पहिली पद्धत
-    try {
-
-        if (navigator.clipboard && window.isSecureContext) {
-            await navigator.clipboard.writeText(comment);
-            copied = true;
-        }
+        document.getElementById("message").textContent =
+            "✅ कॉमेंट कॉपी झाली! आता गुगलवर पेस्ट करा.";
 
     } catch (error) {
-        copied = false;
-    }
 
-    // दुसरी पद्धत
-    if (!copied) {
-        copied = fallbackCopy(comment);
-    }
+        const box = document.createElement("textarea");
+        box.value = currentComment;
+        box.style.position = "fixed";
+        box.style.left = "-9999px";
 
-    status.style.display = "block";
+        document.body.appendChild(box);
+        box.select();
 
-    if (copied) {
+        const success = document.execCommand("copy");
+        box.remove();
 
-        status.innerHTML =
-        "✅ अभिप्राय कॉपी झाला!<br><br>" +
-        "आता गुगल अभिप्राय पेजमध्ये जाऊन पेस्ट करा. ❤️";
-
-    } else {
-
-        status.innerHTML =
-        "⚠️ ब्राउजरने आपोआप कॉपी करण्यास परवानगी दिली नाही.<br><br>" +
-        "खालील मजकूर दाबून धरून कॉपी करा:<br><br>" +
-        "<b></b>";
-
-        const bold = status.querySelector("b");
-        bold.textContent = comment;
-
-        // मजकूर निवडण्यासाठी सोय
-        const copyButton = document.createElement("button");
-
-        copyButton.textContent = "मजकूर निवडा";
-        copyButton.style.cssText =
-        "margin-top:12px;padding:10px 15px;border:0;border-radius:8px;background:#087a35;color:white;font-weight:bold;";
-
-        copyButton.onclick = function() {
-            const range = document.createRange();
-            range.selectNodeContents(bold);
-
-            const selection = window.getSelection();
-            selection.removeAllRanges();
-            selection.addRange(range);
-        };
-
-        status.appendChild(copyButton);
-    }
-
-    if (!reviewWindow) {
-        status.innerHTML +=
-        "<br><br>गुगल पेज उघडले नाही? <a href='" +
-        reviewLink +
-        "' target='_blank'>येथे क्लिक करा</a>.";
-    }
-
-}
-
-// वेबसाइट शेअर करणे
-async function shareWebsite() {
-
-    const data = {
-        title: "डी आर सुपर शॉपी",
-        text: "डी आर सुपर शॉपी - कमी दर • विश्वासार्ह गुणवत्ता",
-        url: window.location.href
-    };
-
-    if (navigator.share) {
-
-        try {
-            await navigator.share(data);
-        } catch (error) {}
-
-    } else {
-
-        try {
-            await navigator.clipboard.writeText(
-                data.text + " " + data.url
-            );
-
-            alert("वेबसाइटची लिंक कॉपी झाली! मित्रांना पाठवा.");
-
-        } catch (error) {
-
-            alert("कृपया वेबसाइटची लिंक कॉपी करून शेअर करा.");
-
-        }
+        document.getElementById("message").textContent =
+            success
+            ? "✅ कॉमेंट कॉपी झाली!"
+            : "कॉपी झाली नाही. कॉमेंटवर दाबून धरून कॉपी करा.";
     }
 }
 
-</script>
-
-</body>
-</html>
+function openGoogleReview() {
+    window.open(
+        "https://g.page/r/CSbW_UKlUx2FEBM/review",
+        "_blank"
+    );
+}
