@@ -1,78 +1,248 @@
 
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#087a3c">
+<title>DR SUPER SHOPEE | मेहुणबारे</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Arial,sans-serif;
+  background:linear-gradient(145deg,#eaffef,#f5fff8);
+  color:#183c28;
+  padding:18px 13px;
+}
+.container{max-width:480px;margin:auto}
+.header{
+  text-align:center;
+  background:linear-gradient(135deg,#05652f,#12a653);
+  color:white;padding:30px 15px;
+  border-radius:23px;
+  box-shadow:0 8px 22px #0002;
+}
+.logo{
+  width:82px;height:82px;border-radius:50%;
+  background:white;color:#087a3c;
+  display:flex;align-items:center;justify-content:center;
+  font-size:27px;font-weight:bold;
+  margin:0 auto 12px;border:4px solid #c9ffda;
+}
+.header h1{font-size:27px;margin-bottom:8px}
+.header p{font-size:14px}
+.welcome{text-align:center;margin:24px 0}
+.welcome h2{color:#087a3c;font-size:22px;margin-bottom:8px}
+.welcome p{font-size:14px;color:#607366;line-height:1.6}
+.card{
+  background:white;padding:22px 17px;
+  border-radius:18px;margin:16px 0;
+  box-shadow:0 5px 18px #0000000d;
+  text-align:center;
+}
+.card h3{font-size:20px;color:#087a3c;margin-bottom:10px}
+.card p{font-size:14px;color:#65756b;line-height:1.6;margin-bottom:13px}
+button,.link-btn{
+  width:100%;display:block;border:0;border-radius:12px;
+  padding:15px 12px;margin-top:10px;
+  font-size:15px;font-weight:bold;cursor:pointer;
+  text-decoration:none;text-align:center;
+}
+button:active,.link-btn:active{transform:scale(.98)}
+.generate{background:#087a3c;color:white}
+.copy{background:#e5f5e9;color:#087a3c;border:1px solid #b7e5c7}
+.google{background:#fbbc04;color:#292929}
+.whatsapp{background:#20b95a;color:white}
+.instagram{
+  background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf);
+  color:white
+}
+.share{background:#1769aa;color:white}
+.comment-box{
+  width:100%;min-height:120px;margin-top:15px;
+  padding:14px;border:2px dashed #78bd8e;
+  border-radius:12px;background:#f5fff7;
+  font-family:Arial,sans-serif;font-size:15px;
+  line-height:1.7;color:#254c34;resize:vertical;
+}
+.message{min-height:22px;margin-top:12px;color:#087a3c;font-size:13px;font-weight:bold}
+.note{font-size:12px;color:#777;line-height:1.6;margin-top:12px}
+.footer{text-align:center;padding:22px 5px;color:#718076;font-size:12px;line-height:1.9}
+.footer strong{color:#087a3c}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header class="header">
+  <div class="logo">DR</div>
+  <h1>डी आर सुपर शॉपी</h1>
+  <p>कमी दर • विश्वासार्ह गुणवत्ता</p>
+</header>
+
+<section class="welcome">
+  <h2>आपले हार्दिक स्वागत! 🙏</h2>
+  <p>आपल्या विश्वासासाठी आणि प्रेमासाठी मनःपूर्वक धन्यवाद.</p>
+</section>
+
+<section class="card">
+  <h3>⭐ गुगलवर अभिप्राय द्या</h3>
+  <p>आपला अनुभव आमच्यासाठी महत्त्वाचा आहे!</p>
+
+  <button class="generate" onclick="generateComment()">
+    🔄 नवीन अभिप्राय तयार करा
+  </button>
+
+  <textarea id="commentBox" class="comment-box"
+    placeholder="येथे तुमचा अभिप्राय दिसेल..."
+    readonly></textarea>
+
+  <button class="copy" onclick="copyComment()">
+    📋 कॉमेंट कॉपी करा
+  </button>
+
+  <button class="google" onclick="openGoogleReview()">
+    ⭐ गुगल अभिप्राय पेज उघडा
+  </button>
+
+  <div id="message" class="message"></div>
+
+  <div class="note">
+    कृपया आपल्या खऱ्या अनुभवाशी जुळणारा अभिप्राय निवडा.
+    Google वर स्वतःचा रेटिंग आणि अभिप्राय सबमिट करा.
+  </div>
+</section>
+
+<section class="card">
+  <h3>💚 WhatsApp Group</h3>
+  <p>नवीन ऑफर्स आणि आकर्षक डिस्काउंटची माहिती मिळवा.</p>
+  <a class="link-btn whatsapp"
+     href="https://chat.whatsapp.com/DCjVnv4JCdEGbKR5B0wCHq"
+     target="_blank" rel="noopener">
+    WhatsApp ग्रुपमध्ये सहभागी व्हा
+  </a>
+</section>
+
+<section class="card">
+  <h3>📸 Instagram</h3>
+  <p>नवीन ऑफर्स आणि अपडेट्ससाठी आम्हाला फॉलो करा.</p>
+  <a class="link-btn instagram"
+     href="https://www.instagram.com/dr_super_shopee_mehunbare/"
+     target="_blank" rel="noopener">
+    Instagram वर फॉलो करा
+  </a>
+</section>
+
+<section class="card">
+  <h3>🤝 मित्रांसोबत शेअर करा</h3>
+  <p>आपल्या मित्रांना आणि कुटुंबियांना आमच्या दुकानाबद्दल सांगा.</p>
+  <button class="share" onclick="shareWebsite()">
+    📲 वेबसाइट शेअर करा
+  </button>
+</section>
+
+<footer class="footer">
+  <strong>DR SUPER SHOPEE</strong><br>
+  स्वामी समर्थ केंद्राजवळ,<br>
+  धुळे–चाळीसगाव जुना महामार्ग,<br>
+  मेहुणबारे – ४२४१०६<br>
+  हेल्पलाईन: ७८८७५६००२५<br>
+  कमी दर • विश्वासार्ह गुणवत्ता<br>
+  © 2026 DR SUPER SHOPEE
+</footer>
+
+</div>
+
+<script>
+const googleReviewURL =
+"https://g.page/r/CSbW_UKlUx2FEBM/review";
+
+const websiteURL =
+"https://drhome5038-spec.github.io/dr-super-shopee-qr/";
+
 const reviews = [
-"डी आर सुपर शॉपीमध्ये खूप चांगली खरेदीची सोय आहे. सर्व वस्तू एकाच ठिकाणी मिळतात.",
-"उत्तम सुपर शॉपी, चांगली गुणवत्ता आणि योग्य दर. खरेदीचा अनुभव छान!",
-"परिसरातील एक विश्वासार्ह सुपर शॉपी. नक्की भेट द्या.",
-"दुकान स्वच्छ आणि व्यवस्थित आहे. सामान शोधणेही सोपे जाते.",
-"किराणा आणि रोजच्या गरजेच्या वस्तूंसाठी उत्तम पर्याय.",
-"चांगली सेवा आणि खरेदीसाठी छान वातावरण.",
-"विविध प्रकारच्या वस्तू एकाच छताखाली उपलब्ध आहेत.",
-"योग्य किंमतीत चांगल्या वस्तू मिळतात.",
-"कुटुंबासोबत खरेदी करण्यासाठी उत्तम दुकान.",
-"डी आर सुपर शॉपीमधील खरेदीचा अनुभव समाधानकारक होता.",
-"दुकानातील वस्तूंची विविधता आवडली.",
-"ग्राहकांशी चांगले वागतात आणि मदत करतात.",
-"रोजच्या गरजेच्या वस्तूंसाठी सोयीचे ठिकाण.",
-"चांगली व्यवस्था आणि खरेदीचा आनंददायी अनुभव.",
-"परिसरातील ग्राहकांसाठी खूप उपयोगी सुपरमार्केट.",
-"एकाच ठिकाणी भरपूर पर्याय मिळतात.",
-"दुकानाची मांडणी आणि वस्तूंची उपलब्धता छान आहे.",
-"योग्य दरात खरेदी करण्यासाठी चांगला पर्याय.",
-"डी आर सुपर शॉपीची सेवा आवडली. पुन्हा नक्की भेट देईन.",
-"कमी दर आणि विश्वासार्ह गुणवत्ता — खरेदीचा चांगला अनुभव!"
+"डी आर सुपर शॉपीमध्ये योग्य दरात चांगल्या दर्जाच्या वस्तू मिळतात. खरेदीचा अनुभव छान आहे.",
+"दुकान खूप छान आहे. किराणा आणि घरगुती वस्तूंचे पर्याय भरपूर आहेत.",
+"वाजवी दरात चांगल्या वस्तू मिळतात. स्टाफचे वागणेही चांगले आहे.",
+"एकाच ठिकाणी घरासाठी लागणारे अनेक सामान मिळते. खरेदी करणे सोपे जाते.",
+"दुकान स्वच्छ आणि व्यवस्थित आहे. खरेदीचा अनुभव चांगला वाटला.",
+"कमी दरात चांगल्या गुणवत्तेच्या वस्तू मिळतात.",
+"स्टाफ मदतशील आहे आणि ग्राहकांना चांगली सेवा मिळते.",
+"गावात असे छान सुपर शॉपी असणे ही आनंदाची गोष्ट आहे.",
+"वस्तूंची व्हरायटी चांगली आहे आणि दरही योग्य आहेत.",
+"कुटुंबासोबत खरेदी करण्यासाठी उत्तम दुकान आहे.",
+"दुकानात आवश्यक वस्तू सहज मिळतात. सेवा चांगली आहे.",
+"ऑफर्स आणि डिस्काउंटमुळे खरेदीचा चांगला अनुभव मिळतो.",
+"ग्राहकांशी चांगले वागतात आणि खरेदीसाठी मदत करतात.",
+"दैनंदिन गरजेच्या वस्तूंसाठी चांगले ठिकाण आहे.",
+"दुकानातील मांडणी व्यवस्थित आहे. वस्तू शोधणे सोपे जाते.",
+"योग्य किंमत आणि चांगली सेवा यामुळे खरेदीचा अनुभव समाधानकारक आहे.",
+"डी आर सुपर शॉपीमध्ये पुन्हा खरेदी करायला नक्की आवडेल.",
+"चांगली सेवा, योग्य दर आणि भरपूर पर्याय उपलब्ध आहेत.",
+"मेहुणबारे परिसरातील खरेदीसाठी एक चांगला पर्याय आहे.",
+"एकूण खरेदीचा अनुभव चांगला होता. धन्यवाद डी आर सुपर शॉपी!"
 ];
 
-let currentComment = "";
-
-function generateComment() {
-    const index = Math.floor(Math.random() * reviews.length);
-
-    currentComment = reviews[index];
-
-    document.getElementById("commentBox").textContent =
-        currentComment;
-
-    document.getElementById("message").textContent =
-        "नवीन अभिप्राय तयार झाला! ❤️";
+function generateComment(){
+  const index = Math.floor(Math.random()*reviews.length);
+  document.getElementById("commentBox").value = reviews[index];
+  document.getElementById("message").textContent =
+    "✅ नवीन अभिप्राय तयार झाला!";
 }
 
-async function copyComment() {
+async function copyComment(){
+  const box = document.getElementById("commentBox");
+  const message = document.getElementById("message");
 
-    if (!currentComment) {
-        document.getElementById("message").textContent =
-            "आधी नवीन अभिप्राय तयार करा.";
-        return;
+  if(!box.value.trim()){
+    message.textContent = "आधी नवीन अभिप्राय तयार करा.";
+    return;
+  }
+
+  try{
+    if(navigator.clipboard && window.isSecureContext){
+      await navigator.clipboard.writeText(box.value);
+    }else{
+      box.focus();
+      box.select();
+      const success = document.execCommand("copy");
+      if(!success) throw new Error("Copy failed");
     }
+    message.textContent = "✅ कॉमेंट कॉपी झाली! आता Google वर पेस्ट करा.";
+  }catch(error){
+    box.focus();
+    box.select();
+    message.textContent =
+      "कॉपी झाली नाही. कॉमेंटवर Long Press करून Copy निवडा.";
+  }
+}
 
-    try {
-        await navigator.clipboard.writeText(currentComment);
+function openGoogleReview(){
+  window.open(googleReviewURL,"_blank");
+}
 
-        document.getElementById("message").textContent =
-            "✅ कॉमेंट कॉपी झाली! आता गुगलवर पेस्ट करा.";
+async function shareWebsite(){
+  const data = {
+    title:"DR SUPER SHOPEE",
+    text:"डी आर सुपर शॉपी - कमी दर • विश्वासार्ह गुणवत्ता!",
+    url:websiteURL
+  };
 
-    } catch (error) {
-
-        const box = document.createElement("textarea");
-        box.value = currentComment;
-        box.style.position = "fixed";
-        box.style.left = "-9999px";
-
-        document.body.appendChild(box);
-        box.select();
-
-        const success = document.execCommand("copy");
-        box.remove();
-
-        document.getElementById("message").textContent =
-            success
-            ? "✅ कॉमेंट कॉपी झाली!"
-            : "कॉपी झाली नाही. कॉमेंटवर दाबून धरून कॉपी करा.";
+  try{
+    if(navigator.share){
+      await navigator.share(data);
+    }else if(navigator.clipboard && window.isSecureContext){
+      await navigator.clipboard.writeText(websiteURL);
+      alert("वेबसाइटची लिंक कॉपी झाली!");
+    }else{
+      prompt("वेबसाइटची लिंक कॉपी करा:",websiteURL);
     }
+  }catch(error){
+    // Share बंद केल्यास काही करायची गरज नाही.
+  }
 }
-
-function openGoogleReview() {
-    window.open(
-        "https://g.page/r/CSbW_UKlUx2FEBM/review",
-        "_blank"
-    );
-}
+</script>
+</body>
+</html>
